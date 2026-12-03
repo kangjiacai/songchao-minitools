@@ -7,3 +7,21 @@ dist/
 __pycache__/
 .pytest_cache/
 apps/song-wardrobe/art/demo/
+
+# Local Python / Node environments
+.venv/
+node_modules/
+
+# Account asset binary images (archived locally, excluded from Git)
+account-assets/notes/**/*.png
+account-assets/notes/**/*.jpg
+account-assets/pose-library/**/*.png
+account-assets/pose-library/**/*.jpg
+account-assets/template-v3/assets/*.png
+account-assets/template-v3/sample*.png
+account-assets/template-v3/sheet.png
+account-assets/template-v3/_render-*.png
+account-assets/template-v3/inspect/
+account-assets/character/**/*.png
+account-assets/character/**/*.jpg
+account-assets/shared/*.png

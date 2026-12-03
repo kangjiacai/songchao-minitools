@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="structure">
+  <div class="paper"></div>
+  <div class="paper-wash"></div>
+
+  <div class="mark">宋朝姑娘<span class="no">No.40</span></div>
+  <div class="title">梅花纸帐怎么搭</div>
+
+  <svg class="diagram" viewBox="0 0 1000 860" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="lacquer" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#1A1614"/>
+        <stop offset="0.28" stop-color="#4A4038"/>
+        <stop offset="0.5" stop-color="#2A2420"/>
+        <stop offset="1" stop-color="#141210"/>
+      </linearGradient>
+      <linearGradient id="lacquerBack" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#1C1816"/>
+        <stop offset="0.4" stop-color="#3A322C"/>
+        <stop offset="1" stop-color="#181412"/>
+      </linearGradient>
+      <linearGradient id="woodTop" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#D8C4A2"/>
+        <stop offset="1" stop-color="#B8966C"/>
+      </linearGradient>
+      <linearGradient id="woodSide" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#C4A078"/>
+        <stop offset="1" stop-color="#8E6A44"/>
+      </linearGradient>
+      <linearGradient id="paperCurtain" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="rgba(255,252,245,0.22)"/>
+        <stop offset="0.15" stop-color="rgba(252,247,236,0.58)"/>
+        <stop offset="0.85" stop-color="rgba(245,236,220,0.50)"/>
+        <stop offset="1" stop-color="rgba(236,226,208,0.28)"/>
+      </linearGradient>
+      <linearGradient id="tin" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#9AA4A6"/>
+        <stop offset="0.35" stop-color="#E4E8E8"/>
+        <stop offset="0.7" stop-color="#C4CCCE"/>
+        <stop offset="1" stop-color="#7A8486"/>
+      </linearGradient>
+      <filter id="soft" x="-5%" y="-5%" width="110%" height="110%">
+        <feGaussianBlur stdDeviation="0.2"/>
+      </filter>
+    </defs>
+
+    <!-- faint ground -->
+    <ellipse cx="520" cy="742" rx="300" ry="22" fill="rgba(58,50,44,0.06)"/>
+
+    <!-- ========== BACK STRUCTURE ========== -->
+    <!-- back posts (behind curtains) -->
+    <g>
+      <!-- BL post -->
+      <path d="M363 125 L377 125 L377 555 L363 555 Z" fill="url(#lacquerBack)"/>
+      <path d="M363 125 L377 125 L377 555 L363 555 Z" fill="none" stroke="#1A1614" stroke-width="0.8"/>
+      <!-- BL cap -->
+      <rect x="358" y="112" width="24" height="14" rx="1" fill="#1A1614" stroke="#0E0C0A" stroke-width="0.6"/>
+      <!-- BR post -->
+      <path d="M783 125 L797 125 L797 555 L783 555 Z" fill="url(#lacquerBack)"/>
+      <path d="M783 125 L797 125 L797 555 L783 555 Z" fill="none" stroke="#1A1614" stroke-width="0.8"/>
+      <rect x="778" y="112" width="24" height="14" rx="1" fill="#1A1614" stroke="#0E0C0A" stroke-width="0.6"/>
+    </g>
+
+    <!-- back curtain (more visible as a plane) -->
+    <path d="M385 148 L771 148 L771 498 Q700 508, 578 500 Q456 508, 385 498 Z"
+          fill="url(#paperCurtain)" stroke="rgba(58,50,44,0.22)" stroke-width="1"/>
+    <g stroke="rgba(58,50,44,0.10)" stroke-width="0.8" fill="none">
+      <path d="M430 150 L430 500"/>
+      <path d="M500 150 L500 502"/>
+      <path d="M578 150 L578 500"/>
+      <path d="M656 150 L656 502"/>
+      <path d="M726 150 L726 500"/>
+    </g>
+
+    <!-- ========== BED ========== -->
+    <!-- platform top (oblique parallelogram) FL 280,680 / FR 700,680 / BR 790,555 / BL 370,555 -->
+    <path d="M280 680 L700 680 L790 555 L370 555 Z" fill="url(#woodTop)" stroke="#3A322C" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- front apron -->
+    <path d="M280 680 L700 680 L700 708 L280 708 Z" fill="url(#woodSide)" stroke="#3A322C" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- right apron -->
+    <path d="M700 680 L790 555 L790 583 L700 708 Z" fill="#8A6640" stroke="#3A322C" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- wood grain on top -->
+    <g stroke="rgba(90,60,30,0.18)" stroke-width="0.7" fill="none">
+      <path d="M300 672 L720 672"/>
+      <path d="M318 648 L738 648"/>
+      <path d="M336 624 L756 624"/>
+      <path d="M354 600 L774 600"/>
+      <path d="M372 576 L792 576"/>
+    </g>
+    <!-- short legs -->
+    <g fill="#5C4030" stroke="#3A322C" stroke-width="1">
+      <path d="M292 708 L308 708 L308 736 L292 736 Z"/>
+      <path d="M668 708 L684 708 L684 736 L668 736 Z"/>
+      <path d="M760 583 L774 583 L774 608 L760 608 Z"/>
+      <path d="M384 555 L396 555 L396 548 L384 548 Z" opacity="0"/><!-- back legs mostly hidden -->
+    </g>
+
+    <!-- mattress / 褥, inset on the platform -->
+    <path d="M304 668 L684 668 L764 568 L384 568 Z"
+          fill="#EDE3CF" stroke="#8A7A64" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M304 668 L684 668 L684 676 L304 676 Z" fill="#D4C4A8" stroke="none"/>
+    <!-- quilt folds -->
+    <g stroke="rgba(90,70,50,0.22)" stroke-width="0.9" fill="none">
+      <path d="M360 655 Q470 648, 580 652"/>
+      <path d="M400 628 Q510 622, 640 628"/>
+      <path d="M430 600 Q530 596, 680 602"/>
+    </g>
+    <!-- small bolster at the back of the bed -->
+    <ellipse cx="560" cy="596" rx="72" ry="16" fill="#E8DCC8" stroke="#7A6A58" stroke-width="0.9"/>
+    <path d="M492 596 Q560 586, 628 596" fill="none" stroke="rgba(90,70,50,0.25)" stroke-width="0.8"/>
+
+    <!-- ========== SIDE / FRONT CURTAINS (behind front posts, over bed) ========== -->
+    <!-- left side curtain -->
+    <path d="M292 248 L358 140 L358 500 Q324 512, 292 502 Z"
+          fill="url(#paperCurtain)" stroke="rgba(58,50,44,0.25)" stroke-width="1"/>
+    <path d="M322 240 L322 504" stroke="rgba(58,50,44,0.10)" stroke-width="0.8"/>
+    <!-- right side curtain -->
+    <path d="M712 248 L778 140 L778 500 Q744 512, 712 502 Z"
+          fill="url(#paperCurtain)" stroke="rgba(58,50,44,0.25)" stroke-width="1"/>
+
+    <!-- front curtains, parted in the middle -->
+    <path d="M298 252 L468 252 L468 508 Q400 520, 330 514 Q298 510, 298 500 Z"
+          fill="url(#paperCurtain)" stroke="rgba(58,50,44,0.28)" stroke-width="1.1"/>
+    <g stroke="rgba(58,50,44,0.12)" stroke-width="0.8" fill="none">
+      <path d="M340 254 L340 512"/>
+      <path d="M404 254 L404 512"/>
+    </g>
+    <path d="M532 252 L702 252 L702 500 Q702 510, 670 514 Q600 520, 532 508 Z"
+          fill="url(#paperCurtain)" stroke="rgba(58,50,44,0.28)" stroke-width="1.1"/>
+    <g stroke="rgba(58,50,44,0.12)" stroke-width="0.8" fill="none">
+      <path d="M596 254 L596 512"/>
+      <path d="M660 254 L660 508"/>
+    </g>
+
+    <!-- ========== TOP GRID 大方格帐顶 ========== -->
+    <!-- top plane: FL 280,250 / FR 700,250 / BR 790,125 / BL 370,125 -->
+    <!-- outer frame beams (slightly thicker) -->
+    <g fill="#C4A882" stroke="#3A322C" stroke-width="1.3" stroke-linejoin="round">
+      <!-- front beam -->
+      <path d="M272 250 L708 250 L708 264 L272 264 Z"/>
+      <!-- back beam -->
+      <path d="M362 125 L798 125 L798 137 L362 137 Z"/>
+      <!-- left beam -->
+      <path d="M280 250 L370 125 L382 125 L292 250 Z"/>
+      <!-- right beam -->
+      <path d="M700 250 L790 125 L802 125 L712 250 Z"/>
+    </g>
+    <!-- interior grid: 3 along width, 2 along depth — 大方格 -->
+    <g stroke="#3A322C" stroke-width="1.15" fill="none" stroke-linecap="square">
+      <!-- width divisions, front 280-700 at y=250: 420/3=140 → 420, 560 -->
+      <!-- corresponding back 370-790 at y=125: 510, 650 -->
+      <path d="M420 250 L510 125"/>
+      <path d="M560 250 L650 125"/>
+      <!-- depth mid-rail: mid between y=250 and y=125 → y=187.5, x shift 45 -->
+      <path d="M325 187.5 L745 187.5"/>
+    </g>
+    <!-- subtle inner highlight on front beam -->
+    <path d="M276 252 L704 252" stroke="rgba(255,248,230,0.45)" stroke-width="0.8"/>
+
+    <!-- ========== FRONT POSTS (in front of curtains) ========== -->
+    <!-- FL post -->
+    <path d="M272 250 L288 250 L288 680 L272 680 Z" fill="url(#lacquer)"/>
+    <path d="M272 250 L288 250 L288 680 L272 680 Z" fill="none" stroke="#0E0C0A" stroke-width="0.9"/>
+    <path d="M275 252 L275 678" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+    <rect x="266" y="236" width="28" height="16" rx="1.2" fill="#1A1614" stroke="#0E0C0A" stroke-width="0.7"/>
+    <!-- FR post -->
+    <path d="M692 250 L708 250 L708 680 L692 680 Z" fill="url(#lacquer)"/>
+    <path d="M692 250 L708 250 L708 680 L692 680 Z" fill="none" stroke="#0E0C0A" stroke-width="0.9"/>
+    <path d="M695 252 L695 678" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+    <rect x="686" y="236" width="28" height="16" rx="1.2" fill="#1A1614" stroke="#0E0C0A" stroke-width="0.7"/>
+
+    <!-- ========== 半锡瓶 + 疏梅, hung on the FR post (outer side) ========== -->
+    <g transform="translate(0,0)">
+      <!-- hook on the post -->
+      <path d="M708 348 L722 348 L722 356" fill="none" stroke="#2A2420" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- cord -->
+      <path d="M722 356 C722 364, 728 368, 728 376" fill="none" stroke="#4A4038" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- bottle: small 胆瓶 -->
+      <path d="M728 376
+               C722 376, 720 380, 720 386
+               C712 396, 710 418, 728 424
+               C746 418, 744 396, 736 386
+               C736 380, 734 376, 728 376 Z"
+            fill="url(#tin)" stroke="#5A6466" stroke-width="1.1"/>
+      <!-- mouth -->
+      <ellipse cx="728" cy="376" rx="7" ry="2.4" fill="#D8DEDE" stroke="#5A6466" stroke-width="0.9"/>
+      <ellipse cx="728" cy="375.2" rx="4.5" ry="1.4" fill="#6A7476"/>
+      <!-- highlight -->
+      <path d="M722 392 C720 404, 724 414, 728 418" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.1" stroke-linecap="round"/>
+
+      <!-- 疏梅 branch, rising to the right -->
+      <g fill="none" stroke="#3A322C" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M728 374 C742 350, 770 300, 818 246" stroke-width="2.1"/>
+        <path d="M768 312 C782 300, 802 304, 816 322" stroke-width="1.35"/>
+        <path d="M796 274 C808 262, 828 266, 838 284" stroke-width="1.25"/>
+        <path d="M746 348 C752 336, 768 334, 778 344" stroke-width="1.15"/>
+      </g>
+      <!-- blossoms + buds -->
+      <g>
+        <!-- blossom A, main -->
+        <g transform="translate(818,246) rotate(-18)">
+          <g fill="#F7F2E6" stroke="#C4B09A" stroke-width="0.7">
+            <ellipse cx="0" cy="-7" rx="3.6" ry="5.2"/>
+            <ellipse cx="0" cy="-7" rx="3.6" ry="5.2" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-7" rx="3.6" ry="5.2" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-7" rx="3.6" ry="5.2" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-7" rx="3.6" ry="5.2" transform="rotate(288)"/>
+          </g>
+          <circle r="1.5" fill="#C4A070"/>
+        </g>
+        <!-- blossom B -->
+        <g transform="translate(838,280) rotate(22)">
+          <g fill="#F4EDE0" stroke="#C4B09A" stroke-width="0.65">
+            <ellipse cx="0" cy="-6.2" rx="3.1" ry="4.6"/>
+            <ellipse cx="0" cy="-6.2" rx="3.1" ry="4.6" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-6.2" rx="3.1" ry="4.6" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-6.2" rx="3.1" ry="4.6" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-6.2" rx="3.1" ry="4.6" transform="rotate(288)"/>
+          </g>
+          <circle r="1.3" fill="#C4A070"/>
+        </g>
+        <!-- blossom C, smaller, on side twig -->
+        <g transform="translate(816,318) rotate(-8)">
+          <g fill="#F7F2E6" stroke="#C4B09A" stroke-width="0.6">
+            <ellipse cx="0" cy="-5.4" rx="2.7" ry="4.0"/>
+            <ellipse cx="0" cy="-5.4" rx="2.7" ry="4.0" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-5.4" rx="2.7" ry="4.0" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-5.4" rx="2.7" ry="4.0" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-5.4" rx="2.7" ry="4.0" transform="rotate(288)"/>
+          </g>
+          <circle r="1.15" fill="#C4A070"/>
+        </g>
+        <!-- buds -->
+        <ellipse cx="778" cy="344" rx="2.2" ry="3.4" fill="#E8D8C8" stroke="#A89080" stroke-width="0.6" transform="rotate(-30 778 344)"/>
+        <ellipse cx="752" cy="352" rx="1.8" ry="2.8" fill="#E0D0C0" stroke="#A89080" stroke-width="0.55" transform="rotate(-40 752 352)"/>
+      </g>
+    </g>
+
+    <!-- ========== CALLOUTS ========== -->
+    <g fill="#3A322C" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="28" letter-spacing="0.06em">
+      <!-- 大方格帐顶 : above left of the grid -->
+      <path d="M200 168 L325 168 L355 196" fill="none" stroke="#3A322C" stroke-opacity="0.45" stroke-width="1.15"/>
+      <circle cx="355" cy="196" r="2.6" fill="#3A322C" fill-opacity="0.7"/>
+      <text x="40" y="176">大方格帐顶</text>
+
+      <!-- 细白楮衾作帐 : left mid, to left front curtain -->
+      <path d="M40 430 L200 430 L298 470" fill="none" stroke="#3A322C" stroke-opacity="0.45" stroke-width="1.15"/>
+      <circle cx="298" cy="470" r="2.6" fill="#3A322C" fill-opacity="0.7"/>
+      <text x="40" y="418">细白楮衾作帐</text>
+
+      <!-- 四角黑漆柱 : left, to FL post mid -->
+      <path d="M40 620 L180 620 L272 520" fill="none" stroke="#3A322C" stroke-opacity="0.45" stroke-width="1.15"/>
+      <circle cx="272" cy="520" r="2.6" fill="#3A322C" fill-opacity="0.7"/>
+      <text x="40" y="608">四角黑漆柱</text>
+
+      <!-- 柱挂半锡瓶插梅 : above the canopy, in the right margin -->
+      <path d="M990 78 L860 78 L838 248" fill="none" stroke="#3A322C" stroke-opacity="0.45" stroke-width="1.15"/>
+      <circle cx="838" cy="248" r="2.6" fill="#3A322C" fill-opacity="0.7"/>
+      <text x="990" y="66" text-anchor="end">柱挂半锡瓶插梅</text>
+
+      <!-- 独床 : below, to front apron -->
+      <path d="M500 820 L500 790 L520 708" fill="none" stroke="#3A322C" stroke-opacity="0.45" stroke-width="1.15"/>
+      <circle cx="520" cy="708" r="2.6" fill="#3A322C" fill-opacity="0.7"/>
+      <text x="500" y="848" text-anchor="middle">独床</text>
+    </g>
+  </svg>
+
+  <div class="takeaway">独床四角立黑漆柱，顶作大方格帐架，再用细白楮衾罩住；柱上可挂半锡瓶，插几枝疏梅。</div>
+  <div class="cite">出处：南宋 林洪《山家清事》· 记一种清雅布置，非家家同制</div>
+  <div class="pg">4/8</div>
+</body>
+</html>

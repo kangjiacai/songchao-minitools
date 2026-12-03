@@ -1,0 +1,355 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1080px;
+  height: 1440px;
+  overflow: hidden;
+}
+body {
+  position: relative;
+  background: #F5E5CE;
+  color: #3A322C;
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle xuan-paper grain + faint fiber wash */
+.paper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #F5E5CE;
+  background-image:
+    radial-gradient(rgba(58, 50, 44, 0.035) 0.9px, transparent 1.2px),
+    radial-gradient(rgba(255, 250, 240, 0.22) 0.8px, transparent 1.1px);
+  background-size: 13px 13px, 17px 17px;
+  background-position: 0 0, 6px 8px;
+}
+.paper-wash {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(255, 250, 240, 0.35), transparent 52%),
+    radial-gradient(ellipse at 90% 100%, rgba(210, 190, 160, 0.16), transparent 48%);
+}
+
+.mark {
+  position: absolute;
+  z-index: 8;
+  left: 64px;
+  top: 72px;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: 0.08em;
+  color: #3A322C;
+  line-height: 1;
+  white-space: nowrap;
+}
+.mark .no {
+  letter-spacing: 0.04em;
+  margin-left: 14px;
+}
+
+.pg {
+  position: absolute;
+  z-index: 8;
+  right: 64px;
+  bottom: 52px;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-weight: 500;
+  font-size: 30px;
+  letter-spacing: 0.12em;
+  color: #6E655B;
+  line-height: 1;
+}
+
+.title {
+  position: absolute;
+  z-index: 8;
+  left: 64px;
+  top: 150px;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  color: #3A322C;
+}
+
+.body {
+  position: absolute;
+  z-index: 8;
+  font-size: 42px;
+  line-height: 1.58;
+  color: #4A433C;
+  letter-spacing: 0.02em;
+}
+.cite {
+  position: absolute;
+  z-index: 8;
+  font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  color: #8A8278;
+  line-height: 1.5;
+}
+
+/* COVER ------------------------------------------------ */
+.cover .mark {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #2A2420;
+  top: 68px;
+  left: 64px;
+}
+.cover .mark .no { margin-left: 18px; }
+.cover-type {
+  position: absolute;
+  left: 64px;
+  top: 200px;
+  width: 500px;
+  z-index: 8;
+}
+.hook {
+  font-weight: 700;
+  font-size: 156px;
+  line-height: 1.04;
+  letter-spacing: 0.08em;
+  color: #2A2420;
+}
+.hook span { display: block; }
+.hook-rule {
+  width: 200px;
+  height: 2px;
+  margin-top: 52px;
+  background: #3A322C;
+  opacity: 0.45;
+}
+.sub {
+  margin-top: 36px;
+  font-weight: 700;
+  font-size: 78px;
+  letter-spacing: 0.12em;
+  color: #3A322C;
+  line-height: 1;
+}
+.tag {
+  margin-top: 36px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Noto Sans CJK SC", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  color: #6E655B;
+  line-height: 1;
+}
+.tag .dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(58, 50, 44, 0.22);
+  flex: 0 0 16px;
+}
+.tag .sep { opacity: 0.45; margin: 0 2px; }
+
+.hero-motif {
+  position: absolute;
+  z-index: 2;
+  right: 36px;
+  top: 210px;
+  width: 520px;
+  height: 1120px;
+  pointer-events: none;
+}
+.hero {
+  position: absolute;
+  z-index: 4;
+  right: -40px;
+  top: 200px;
+  width: 664px;
+  height: 1180px;
+  pointer-events: none;
+}
+.hero img {
+  display: block;
+  width: 664px;
+  height: 1180px;
+}
+
+/* STRUCTURE ------------------------------------------- */
+.diagram {
+  position: absolute;
+  z-index: 5;
+  left: 40px;
+  top: 250px;
+  width: 1000px;
+  height: 860px;
+}
+.takeaway {
+  position: absolute;
+  z-index: 8;
+  left: 64px;
+  right: 64px;
+  top: 1136px;
+  font-size: 42px;
+  line-height: 1.55;
+  color: #4A433C;
+  letter-spacing: 0.02em;
+}
+.structure .cite {
+  left: 64px;
+  right: 64px;
+  top: 1290px;
+}
+
+/* COMPARE --------------------------------------------- */
+.compare .title { letter-spacing: 0.04em; }
+.cmp {
+  position: absolute;
+  z-index: 5;
+  left: 64px;
+  right: 64px;
+  top: 250px;
+  height: 1040px;
+}
+.cmp-heads {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 0;
+  align-items: end;
+  padding-bottom: 28px;
+}
+.cmp-col { display: flex; flex-direction: column; align-items: center; }
+.swatch {
+  width: 280px;
+  height: 168px;
+  margin-bottom: 22px;
+}
+.cmp-name {
+  font-weight: 700;
+  font-size: 40px;
+  letter-spacing: 0.12em;
+  color: #3A322C;
+  line-height: 1;
+}
+.cmp-sub {
+  margin-top: 10px;
+  font-family: "Noto Sans CJK SC", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: #8A8278;
+}
+.vrule {
+  width: 1px;
+  background: rgba(58, 50, 44, 0.18);
+  align-self: stretch;
+  margin: 8px 36px 0;
+}
+.cmp-rows { margin-top: 8px; }
+.cmp-row {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  border-top: 1px solid rgba(58, 50, 44, 0.16);
+  padding: 26px 0 28px;
+}
+.cmp-row .k {
+  grid-column: 1 / -1;
+  font-family: "Noto Sans CJK SC", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.18em;
+  color: #8A8278;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+.cmp-row .l, .cmp-row .r {
+  font-size: 40px;
+  line-height: 1.5;
+  color: #4A433C;
+  letter-spacing: 0.02em;
+  padding: 0 28px 0 0;
+}
+.cmp-row .r { padding: 0 0 0 28px; }
+.cmp-row .quote {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.55;
+  letter-spacing: 0.04em;
+  color: #3A322C;
+}
+.cmp-row .v {
+  width: 1px;
+  background: rgba(58, 50, 44, 0.14);
+}
+.compare .cite {
+  left: 64px;
+  right: 64px;
+  top: 1306px;
+}
+
+/* CLOSING --------------------------------------------- */
+.closing .title {
+  left: 64px;
+  top: 150px;
+  width: 620px;
+  letter-spacing: 0.04em;
+}
+.closing .body {
+  left: 64px;
+  top: 360px;
+  width: 940px;
+}
+.closing .hero {
+  right: -30px;
+  top: 560px;
+  width: 450px;
+  height: 800px;
+}
+.closing .hero img {
+  width: 450px;
+  height: 800px;
+}
+.palette {
+  position: absolute;
+  z-index: 8;
+  left: 64px;
+  bottom: 128px;
+  width: 620px;
+}
+.palette .lab {
+  font-family: "Noto Sans CJK SC", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  color: #8A8278;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+.palette .row {
+  display: flex;
+  gap: 22px;
+}
+.sw {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.sw i {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  border: 1px solid rgba(58, 50, 44, 0.18);
+}
+.sw b {
+  font-family: "Noto Sans CJK SC", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  color: #6E655B;
+  line-height: 1;
+}

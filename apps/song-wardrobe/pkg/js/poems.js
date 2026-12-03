@@ -1,6 +1,6 @@
-/* 从 apps/songci-color/pkg/js/data.js 摘出的词与四色。
-   只读复用，不改旧工具。署名以那份名录为准。
-   排除庭院深深、月上柳梢头、岳飞满江红；这份名录里本来没有这几句。 */
+/* 词与四色。最初从 apps/songci-color/pkg/js/data.js 摘出；
+   衣橱在此单独增补，不回写旧工具。
+   排除庭院深深、月上柳梢头、岳飞满江红。 */
 (function () {
   var CI = [
     {
@@ -53,6 +53,27 @@
       colors: [{ name: '熔金', hex: '#E0A84A' }, { name: '暮云', hex: '#8A8EA0' }, { name: '合璧', hex: '#E8DCC0' }, { name: '晚空紫', hex: '#5A4A62' }]
     },
     {
+      id: 'lqz-pengju',
+      poet: '李清照',
+      tune: '渔家傲·记梦',
+      line: '九万里风鹏正举。',
+      colors: [{ name: '云帆', hex: '#C8E4E0' }, { name: '曙金', hex: '#F0B878' }, { name: '仙山青', hex: '#1A6E6A' }, { name: '海风', hex: '#1C345C' }]
+    },
+    {
+      id: 'lqz-zemeng',
+      poet: '李清照',
+      tune: '武陵春',
+      line: '只恐双溪舴艋舟，载不动许多愁。',
+      colors: [{ name: '轻愁', hex: '#EBD4DE' }, { name: '溪光', hex: '#B7D2A8' }, { name: '春溪', hex: '#3F7A4A' }, { name: '舴艋', hex: '#7A4A2E' }]
+    },
+    {
+      id: 'lqz-meixue',
+      poet: '李清照',
+      tune: '清平乐',
+      line: '年年雪里，常插梅花醉。',
+      colors: [{ name: '雪色', hex: '#F5F8FC' }, { name: '酒晕', hex: '#E07080' }, { name: '梅朱', hex: '#A32E42' }, { name: '寒暮', hex: '#1A3330' }]
+    },
+    {
       id: 'ss-chanjuan',
       poet: '苏轼',
       tune: '水调歌头',
@@ -100,6 +121,13 @@
       tune: '卜算子',
       line: '拣尽寒枝不肯栖，寂寞沙洲冷。',
       colors: [{ name: '缺月', hex: '#E8DCC0' }, { name: '疏桐', hex: '#5A6A58' }, { name: '沙洲', hex: '#C8BCA0' }, { name: '寒水', hex: '#7A8C96' }]
+    },
+    {
+      id: 'ss-chibi',
+      poet: '苏轼',
+      tune: '念奴娇·赤壁怀古',
+      line: '大江东去，浪淘尽、千古风流人物。',
+      colors: [{ name: '夜澜', hex: '#B7C8C8' }, { name: '夕照', hex: '#C4622E' }, { name: '江石', hex: '#3A5E48' }, { name: '崖墨', hex: '#241C16' }]
     },
     {
       id: 'ys-wunaihe',
@@ -233,6 +261,20 @@
       tune: '清平乐·村居',
       line: '最喜小儿亡赖，溪头卧剥莲蓬。',
       colors: [{ name: '莲蓬绿', hex: '#6A8A58' }, { name: '溪水', hex: '#7AA4A8' }, { name: '小儿衫', hex: '#E8D0A8' }, { name: '岸草', hex: '#A8B882' }]
+    },
+    {
+      id: 'xqc-kandeng',
+      poet: '辛弃疾',
+      tune: '破阵子',
+      line: '醉里挑灯看剑，梦回吹角连营。',
+      colors: [{ name: '剑银', hex: '#D8E0EE' }, { name: '灯金', hex: '#D4923A' }, { name: '夜酒', hex: '#6A2850' }, { name: '连营', hex: '#141820' }]
+    },
+    {
+      id: 'xqc-jingema',
+      poet: '辛弃疾',
+      tune: '永遇乐·京口北固亭怀古',
+      line: '想当年，金戈铁马，气吞万里如虎。',
+      colors: [{ name: '征尘', hex: '#D4C49A' }, { name: '战旗', hex: '#C47848' }, { name: '铁色', hex: '#7A6858' }, { name: '北暮', hex: '#2E342C' }]
     },
     {
       id: 'jk-lengyue',
@@ -422,6 +464,34 @@
       tune: '清平乐',
       line: '春归何处？寂寞无行路。',
       colors: [{ name: '春尽绿', hex: '#8A9A7A' }, { name: '无行路', hex: '#7A6A58' }, { name: '寂寞灰', hex: '#A8A49C' }, { name: '唤春粉', hex: '#E0C8C0' }]
+    },
+    {
+      id: 'zsz-duxing',
+      poet: '朱淑真',
+      tune: '减字木兰花',
+      line: '独行独坐，独唱独酬还独卧。',
+      colors: [{ name: '灯晕', hex: '#E8A868' }, { name: '庭寂', hex: '#A39888' }, { name: '素罗', hex: '#6A6270' }, { name: '独暮', hex: '#3C2A26' }]
+    },
+    {
+      id: 'lzy-changjiang',
+      poet: '李之仪',
+      tune: '卜算子',
+      line: '我住长江头，君住长江尾。',
+      colors: [{ name: '远岸', hex: '#C9E0D4' }, { name: '暖绛', hex: '#D06A52' }, { name: '江青', hex: '#2A6490' }, { name: '江尾', hex: '#0E3A42' }]
+    },
+    {
+      id: 'sq-xingnao',
+      poet: '宋祁',
+      tune: '玉楼春',
+      line: '红杏枝头春意闹。',
+      colors: [{ name: '春昼', hex: '#F3E08A' }, { name: '杏叶', hex: '#8FBE6A' }, { name: '杏红', hex: '#E25840' }, { name: '暖土', hex: '#7A5014' }]
+    },
+    {
+      id: 'wwy-xinqiu',
+      poet: '吴文英',
+      tune: '唐多令',
+      line: '何处合成愁。离人心上秋。',
+      colors: [{ name: '秋雨', hex: '#C5D4C0' }, { name: '淡金', hex: '#D4B48A' }, { name: '疏柳', hex: '#A09448' }, { name: '心秋', hex: '#6E3038' }]
     },
   ];
   window.WARDROBE_POEMS = {

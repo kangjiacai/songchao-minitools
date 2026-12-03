@@ -30,31 +30,31 @@
       id: 'qinghuan',
       name: '清欢',
       dots: ['#8FB08A', '#F0E6C8'],
-      poemIds: ['lqz-lufei', 'zbz-fenghe', 'xqc-lianpeng', 'yjd-wudi', 'oyx-meican', 'ss-caocao', 'jk-lengxiang', 'cyi-xinghua']
+      poemIds: ['lqz-lufei', 'zbz-fenghe', 'xqc-lianpeng', 'yjd-wudi', 'oyx-meican', 'ss-caocao', 'jk-lengxiang', 'cyi-xinghua', 'sq-xingnao']
     },
     {
       id: 'yanyu',
       name: '烟雨',
       dots: ['#6A7A80', '#D0D6D4'],
-      poemIds: ['ss-yanyu', 'jk-qingku', 'qg-siyu', 'qg-wushi', 'hz-huangyu', 'ss-wuqing', 'yjd-shuangfei']
+      poemIds: ['ss-yanyu', 'jk-qingku', 'qg-siyu', 'qg-wushi', 'hz-huangyu', 'ss-wuqing', 'yjd-shuangfei', 'wwy-xinqiu']
     },
     {
       id: 'weixun',
       name: '微醺',
       dots: ['#C9B06A', '#E0A84A'],
-      poemIds: ['ss-mingyue', 'ys-xinci', 'lqz-rongjin', 'lyou-hongsu', 'yjd-yinjgang', 'zbz-xincheng', 'ly-guihe']
+      poemIds: ['ss-mingyue', 'ys-xinci', 'lqz-rongjin', 'lyou-hongsu', 'yjd-yinjgang', 'zbz-xincheng', 'ly-guihe', 'lqz-meixue']
     },
     {
       id: 'sinian',
       name: '思念',
       dots: ['#D48A9A', '#7A9BAA'],
-      poemIds: ['lqz-meitou', 'lqz-xiangsi', 'jk-feishui', 'ly-yidai', 'qg-jinfeng', 'qg-changshi', 'yjd-caiyun', 'lqz-xunxun']
+      poemIds: ['lqz-meitou', 'lqz-xiangsi', 'jk-feishui', 'ly-yidai', 'qg-jinfeng', 'qg-changshi', 'yjd-caiyun', 'lqz-xunxun', 'lqz-zemeng', 'zsz-duxing', 'lzy-changjiang']
     },
     {
       id: 'guyong',
       name: '孤勇',
       dots: ['#2E3A55', '#E3A35C'],
-      poemIds: ['xqc-lanshan', 'xqc-eersx', 'xqc-dongfeng', 'fzw-biyun', 'fzw-gucheng', 'was-chengjiang', 'jj-yingtao']
+      poemIds: ['xqc-lanshan', 'xqc-eersx', 'xqc-dongfeng', 'fzw-biyun', 'fzw-gucheng', 'was-chengjiang', 'jj-yingtao', 'lqz-pengju', 'ss-chibi', 'xqc-kandeng', 'xqc-jingema']
     },
     {
       id: 'guiyin',

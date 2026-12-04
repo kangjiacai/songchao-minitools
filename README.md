@@ -47,6 +47,6 @@ sh tools/pack.sh
 
 ## 宋朝姑娘账号资产
 
-小红书账号「宋朝姑娘」的轻量文本、索引（`PUBLISHED.md`）、笔记模板 v3 源码及 `shared/` 器物脚本归档在 `account-assets/` 并受 Git 追踪；45 期成图与高分辨率 PNG/JPG 母版（约 150 MB）保留在本地工作区（已通过 `.gitignore` 排除），避免膨胀代码仓库。说明见 `account-assets/README.md`。
+小红书账号「宋朝姑娘」的定稿归档在 `account-assets/`。`main` 已追踪轻量文本、索引（`PUBLISHED.md`）、笔记模板 v3 源码和 `shared/` 器物脚本；`.gitignore` 仍把高分辨率成图留给本地，避免在 `main` 上膨胀仓库。本分支在此之上纳入已发布或已交付的 45 期笔记定稿图、姿势库、模板样张，以及衣橱人物手绘母版（约 150MB）。说明见 `account-assets/README.md`。
 
 No.19（`account-assets/notes/no-19-note20`）只有 `meta.txt`，没有配图。这里不含登录凭证、二维码或抖音素材。三款小工具源码仍只在 `apps/`。
